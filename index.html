@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gopi Uppu portfolio</title>
+<meta name="claude:search" content="Portfolio website of Gopi Uppu, an AI full stack web and mobile developer. It shows projects, skills, experience, certification and contact links on one page with a navy header.">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f8fc;--card:#fff;--ink:#14213d;--muted:#4d5a75;--line:#d8dfec;--accent:#1d5fbf;--head:#0f1b33}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0b1222;--card:#121c33;--ink:#e8eefb;--muted:#a8b5d1;--line:#26355a;--accent:#7dbbff;--head:#0f1b33}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0b1222;--card:#121c33;--ink:#e8eefb;--muted:#a8b5d1;--line:#26355a;--accent:#7dbbff;--head:#0f1b33}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.55 "Source Sans 3",system-ui,sans-serif}
+h1,h2,h3{font-family:Sora,system-ui,sans-serif;line-height:1.2;margin:0;text-wrap:balance}
+a{color:var(--accent)}a:focus-visible,button:focus-visible{outline:3px solid #5ea8ff;outline-offset:2px}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--head);color:#fff;padding:24px 0 56px}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:flex-end;font-size:16px}
+nav a{color:#d6e4ff;text-decoration:none}
+header h1{font-size:clamp(40px,8vw,64px);margin-top:40px}
+.role{font:600 clamp(20px,3.5vw,26px)/1.3 Sora,sans-serif;color:#7dbbff;margin:10px 0 16px}
+header p.intro{max-width:62ch;color:#d6e4ff;margin:0 0 24px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btns a{padding:10px 18px;border:1px solid #7dbbff;border-radius:6px;color:#fff;text-decoration:none;font-weight:600}
+.btns a.main{background:#7dbbff;color:#0f1b33}
+</style>
+<header><div class="wrap">
+<nav aria-label="Sections"><a href="#work">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+<h1>Gopi Uppu</h1>
+<div class="role">AI Full Stack Web &amp; Mobile Developer</div>
+<p class="intro">4+ years building applications across compliance, mortgage, AI and education. I work with React.js, Next.js and React Native on the front end, and Python FastAPI and Node.js on the back end.</p>
+<div class="btns"><a class="main" href="#contact">Contact me</a><a href="https://www.linkedin.com/in/gopi-uppu-492975364/">LinkedIn</a><a href="https://github.com/gopiuppu351">GitHub</a></div>
+</div></header>
+
+<style>
+section{padding:48px 0 0}
+section h2{font-size:30px;margin-bottom:20px}
+.proj{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:24px;margin-bottom:16px}
+.proj .top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 16px;align-items:baseline}
+.proj h3{font-size:22px}
+.proj p{margin:8px 0;color:var(--muted)}
+.proj ul{margin:8px 0 12px;padding-left:20px}
+.stack{font-size:15px;color:var(--muted);border-top:1px solid var(--line);padding-top:10px}
+</style>
+<main class="wrap">
+<section id="work">
+<h2>Projects</h2>
+
+<article class="proj"><div class="top"><h3>Tanva</h3><a href="https://tanva.co/">tanva.co</a></div>
+<p>Compliance platform for CMMC, SOC 2, ISO 9001 and ISO 27001.</p>
+<ul><li>Built the Risk Management module end to end: registry, heat map and risk appetite tracking.</li><li>Implemented PostgreSQL row-level security to keep each customer's data separate.</li><li>Developed the policy review, approval and acknowledgment workflow.</li></ul>
+<div class="stack">Next.js · React · TypeScript · FastAPI · PostgreSQL</div></article>
+
+<article class="proj"><div class="top"><h3>NAF Hub: borrower mortgage platform</h3><a href="https://www.nafhub.com/">nafhub.com</a></div>
+<p>Web and mobile app where borrowers apply for loans, upload documents and track progress. Client: New American Funding, USA.</p>
+<ul><li>Built borrower flows on the web: login, MFA, loan application, dashboard and documents.</li><li>Developed the React Native screens for login, loan application and document upload.</li></ul>
+<div class="stack">React.js · React Native · TypeScript · Redux Toolkit · RTK Query · Azure DevOps</div></article>
+
+<article class="proj"><div class="top"><h3>TasKadence</h3><a href="https://taskadence.com/">taskadence.com</a></div>
+<p>Work management platform for projects, goals, sprints, tasks and timesheets.</p>
+<ul><li>Developed task and bug management with search, filters and saved views.</li><li>Built list, board and timeline views.</li></ul>
+<div class="stack">React · TypeScript · TanStack Query · Supabase Auth · FastAPI · PostgreSQL</div></article>
+
+<article class="proj"><div class="top"><h3>Indrasol corporate website</h3><a href="https://indrasol.com/">indrasol.com</a></div>
+<p>Company website with consultation booking.</p>
+<ul><li>Built the booking flow with email verification, calendar invites and Microsoft Teams notifications.</li><li>Shipped it through a GitHub Actions pipeline to Azure App Service.</li></ul>
+<div class="stack">React · TypeScript · Tailwind CSS · FastAPI · Docker · Azure</div></article>
+
+<article class="proj"><div class="top"><h3>Pulse: AI student training platform</h3><span>Client: BRN Infotech</span></div>
+<p>Training and task management for students and trainers.</p>
+<ul><li>Delivered the full stack, from database schema and REST APIs to the React front end.</li><li>Integrated the OpenAI API for code suggestions and concept explanations.</li></ul>
+<div class="stack">React.js · Node.js · Express.js · MongoDB · OpenAI API</div></article>
+</section>
+
+<style>
+dl{display:grid;grid-template-columns:180px 1fr;margin:0;border-top:1px solid var(--line)}
+dt,dd{margin:0;padding:12px 0;border-bottom:1px solid var(--line)}
+dt{font-weight:600}
+@media (max-width:560px){dl{grid-template-columns:1fr}dt{border:0;padding-bottom:0}dd{padding-top:4px}}
+</style>
+<section id="skills">
+<h2>Skills</h2>
+<dl>
+<dt>Web</dt><dd>React.js, Next.js, TypeScript, JavaScript, Tailwind CSS, Redux Toolkit, Zustand</dd>
+<dt>Mobile</dt><dd>React Native</dd>
+<dt>Back end</dt><dd>Python, FastAPI, Node.js, Express.js, REST APIs</dd>
+<dt>Database</dt><dd>PostgreSQL, Supabase, MongoDB</dd>
+<dt>Security</dt><dd>JWT, OTP, MFA, role-based access control</dd>
+<dt>Cloud and CI/CD</dt><dd>Azure, Azure DevOps, GitHub Actions, Docker</dd>
+<dt>AI</dt><dd>OpenAI API, Claude Code, Cursor</dd>
+</dl>
+</section>
+
+<section id="experience">
+<h2>Experience</h2>
+<dl>
+<dt>Jul 2025 to now</dt><dd><strong>Software Engineer, Full Stack</strong><br>Indrasol Technologies Pvt Ltd</dd>
+<dt>Certification</dt><dd>Claude Certified Architect, Foundations (Anthropic, Aug 2026). <a href="https://www.credly.com/badges/4a13b9df-f599-4d81-b68f-c850e0b6f242">Verify on Credly</a></dd>
+<dt>Education</dt><dd>B.Tech, 2016<br>Loyola Institute of Technology and Management, affiliated with JNTUK</dd>
+</dl>
+</section>
+
+<style>
+#contact{padding-bottom:64px}
+#contact .row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+#copy{font:600 16px "Source Sans 3",sans-serif;padding:8px 14px;border:1px solid var(--accent);border-radius:6px;background:transparent;color:var(--accent);cursor:pointer}
+</style>
+<section id="contact">
+<h2>Contact</h2>
+<div class="row"><a href="mailto:gopiu0351@gmail.com">gopiu0351@gmail.com</a><button type="button" id="copy">Copy email</button></div>
+</section>
+</main>
+<script>
+document.getElementById('copy').addEventListener('click',function(){var b=this;navigator.clipboard.writeText('gopiu0351@gmail.com').then(function(){b.textContent='Copied'},function(){b.textContent='Select the email to copy'})});
+</script>
+</body>
+</html>
